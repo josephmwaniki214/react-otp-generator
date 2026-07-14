@@ -1,16 +1,77 @@
-# React + Vite
+# React OTP Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![OTP Generator Screenshot](images/screenshot.png)
 
-Currently, two official plugins are available:
+A simple React application that generates a secure 6-digit One-Time Password (OTP) with a countdown timer.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Preview
 
-## React Compiler
+The application generates a random six-digit OTP, starts a five-second countdown, disables the Generate button while the OTP is active, and displays an expiration message when the timer reaches zero.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- Generate a random 6-digit OTP
+- Automatic 5-second countdown
+- Button disabled while the timer is running
+- OTP expires automatically
+- Generate a new OTP after expiration
+- Responsive card layout
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## React Concepts Used
+
+- useState
+- useEffect
+- useRef
+- Event Handling
+- Conditional Rendering
+- React Hooks
+
+## Built With
+
+- React
+- JavaScript
+- Vite
+- CSS
+
+## Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/josephmwaniki214/react-otp-generator.git
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run the project
+
+```bash
+npm run dev
+```
+
+## Project Structure
+
+```
+src/
+├── App.jsx
+├── App.css
+├── main.jsx
+```
+
+## Future Improvements
+
+- Copy OTP to clipboard
+- Store OTP history
+- Add dark mode
+- Add custom countdown duration
+
+## Author
+
+Joseph Mwaniki
+
+GitHub:
+https://github.com/josephmwaniki214
